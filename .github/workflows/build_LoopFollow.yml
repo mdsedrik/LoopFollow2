@@ -227,6 +227,10 @@ jobs:
       - name: Sync clock
         run: sudo sntp -sS time.windows.com
 
+      # LoopFollow2: Türkçe arayüz. Kaynak dosyalar repoda değişmez; çeviriler yalnızca derlemede uygulanır.
+      - name: Apply Turkish translation
+        run: python3 Translations/tr/apply_tr.py
+
       # Build signed IPA file
       - name: Fastlane Build & Archive
         run: bundle exec fastlane build_LoopFollow

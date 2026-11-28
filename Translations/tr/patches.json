@@ -1,0 +1,22 @@
+[
+ {"file":"LoopFollow/Alarm/AddAlarm/AlarmTile.swift","old":"Text(type.rawValue)","new":"Text(trDisplay(type.rawValue))"},
+ {"file":"LoopFollow/Alarm/AddAlarm/AddAlarmSheet.swift","old":"Section(header: Text(group.rawValue)","new":"Section(header: Text(trDisplay(group.rawValue))"},
+ {"file":"LoopFollow/Alarm/AlarmEditing/AlarmEditor.swift","old":".navigationTitle(alarm.type.rawValue)","new":".navigationTitle(trDisplay(alarm.type.rawValue))"},
+ {"file":"LoopFollow/Alarm/Alarm.swift","old":"title: titleOverride ?? type.rawValue","new":"title: titleOverride ?? trDisplay(type.rawValue)"},
+ {"file":"LoopFollow/Alarm/Alarm.swift","old":"name = type.rawValue","new":"name = trDisplay(type.rawValue)"},
+ {"file":"LoopFollow/Alarm/Alarm.swift","old":"rawValue == \"always\" ? \"Day & Night\" : rawValue.capitalized","new":"rawValue == \"always\" ? \"Gündüz ve Gece\" : trDisplay(rawValue.capitalized)"},
+ {"file":"LoopFollow/Settings/SettingsMenuView.swift","old":"Section(section.rawValue)","new":"Section(trDisplay(section.rawValue))"},
+ {"file":"LoopFollow/BackgroundRefresh/BackgroundRefreshSettingsView.swift","old":"Text(type.rawValue).tag(type)","new":"Text(trDisplay(type.rawValue)).tag(type)"},
+ {"file":"LoopFollow/Settings/ContactSettingsView.swift","old":"Text(option.rawValue.capitalized)","new":"Text(trDisplay(option.rawValue.capitalized))"},
+ {"file":"LoopFollow/Settings/ContactSettingsView.swift","old":"Text(option.rawValue).tag(option)","new":"Text(trDisplay(option.rawValue)).tag(option)"},
+ {"file":"LoopFollow/Settings/ImportExport/ImportExportSettingsView.swift","old":"Text(\"Export \\(exportType.rawValue)\")","new":"Text(\"\\(trDisplay(exportType.rawValue)) Dışa Aktar\")"},
+ {"file":"LoopFollow/Settings/ImportExport/ImportExportSettingsView.swift","old":".navigationTitle(\"Export \\(viewModel.exportType.rawValue)\")","new":".navigationTitle(\"\\(trDisplay(viewModel.exportType.rawValue)) Dışa Aktar\")"},
+ {"file":"LoopFollow/Stats/TIR/TIRGraphView.swift","old":".value(\"period\", slice.period.rawValue)","new":".value(\"period\", trDisplay(slice.period.rawValue))"},
+ {"file":"LoopFollow/BackgroundRefresh/BackgroundRefreshSettingsView.swift","old":"Text(\"Scanning for \\(viewModel.backgroundRefreshType.rawValue)...\")","new":"Text(\"\\(trDisplay(viewModel.backgroundRefreshType.rawValue)) aranıyor...\")"},
+ {"file":"LoopFollow/Stats/TIR/TIRView.swift","old":"Text(\"Cutoffs in \\(UnitSettingsStore.shared.glucoseUnit.rawValue)\")","new":"Text(\"Eşikler (\\(UnitSettingsStore.shared.glucoseUnit.rawValue))\")"},
+ {"file":"LoopFollow/Onboarding/Steps/ConnectImportStepView.swift","old":"contains(\"Successfully imported\")","new":"contains(\"Başarıyla içe aktarıldı\")"},
+ {"file":"LoopFollow/Settings/ImportExport/ImportExportSettingsView.swift","old":"contains(\"Successfully imported\")","new":"contains(\"Başarıyla içe aktarıldı\")"},
+ {"file":"LoopFollow/Controllers/SpeakBG.swift","old":"            case \"en\": fallthrough","new":"            case \"tr\":\n                return AnnouncementTexts(\n                    stable: \"ve sabit\",\n                    increase: \"ve şu kadar yükseldi:\",\n                    decrease: \"ve şu kadar düştü:\",\n                    currentBGIs: \"Kan şekeri\"\n                )\n            case \"en\": fallthrough"},
+ {"file":"LoopFollow/Controllers/SpeakBG.swift","old":"            \"sv\": \"sv-SE\",","new":"            \"sv\": \"sv-SE\",\n            \"tr\": \"tr-TR\","},
+ {"file":"LoopFollow/Settings/GeneralSettingsView.swift","old":"Text(\"Swedish\").tag(\"sv\")","new":"Text(\"Swedish\").tag(\"sv\")\n                        Text(\"Türkçe\").tag(\"tr\")"}
+]
